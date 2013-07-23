@@ -25,9 +25,9 @@ Window
 
 ### Appearance
 
-- [X] Cursor blinks
+- [x] Cursor blinks
 - Font: `DejaVu Sans Mono, 10-point` (pour PowerLine)
-- [X] Hide mouse pointer when typing in window
+- [x] Hide mouse pointer when typing in window
 
 ### Translation
 
@@ -35,7 +35,7 @@ Window
 
 ### Colours
 
-- [X] Allow terminal to use xterm 256-colour mode
+- [x] Allow terminal to use xterm 256-colour mode
 
 
 Connection
@@ -49,7 +49,7 @@ Connection
 
 #### Auth
 
-- [X] Allow agent forwarding
+- [x] Allow agent forwarding
 - Private key file for authentication = `XXXX.ppk`
 
 KiTTY et Launchy
