@@ -14,7 +14,7 @@ Terminal
 
 ### Features
 
-- [X] Disable application keypad mode (évite de casser le pavé numérique dans Vim)
+- [x] Disable application keypad mode (évite de casser le pavé numérique dans Vim)
 
 
 Window
