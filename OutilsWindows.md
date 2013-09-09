@@ -24,3 +24,5 @@
 - [CCleaner](https://www.piriform.com/ccleaner)
 - [Everything Search Engine](http://voidtools.com/)
 - [WindowPadX](http://hoppfrosch.github.io/WindowPadX/files/WindowPadX-ahk.html)
+
+Voir aussi [Scott Hanselman's 2011 Ultimate Developer and Power Users Tool List](http://www.hanselman.com/blog/ScottHanselmans2011UltimateDeveloperAndPowerUsersToolListForWindows.aspx)
