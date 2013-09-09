@@ -4,6 +4,7 @@
 - [IntelliJ IDEA](https://www.jetbrains.com/idea/)
 - [Vim](http://www.vim.org/download.php)
 - [GNU Emacs](http://www.gnu.org/software/emacs/manual/html_node/efaq-w32/index.html)
+- [Ruby](http://rubyinstaller.org/)
 - [SQLyog](https://www.webyog.com/product/sqlyog)
 - [PuTTY](PuTTY)
 - [WinSCP](http://winscp.net/eng/index.php)
