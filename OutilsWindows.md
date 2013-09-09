@@ -1,2 +1,7 @@
+- [Rapid Environment Editor](http://www.rapidee.com/en/about)
+- [Launchy](http://www.launchy.net/)
+- [SlickRun](http://www.bayden.com/SlickRun/)
 - [Ditto](http://ditto-cp.sourceforge.net/) = Clipboard manager
 - [KatMouse](http://ehiti.de/katmouse/) = Mouse wheel enhancement for Windows
+- [CCleaner](https://www.piriform.com/ccleaner)
+- [Everything Search Engine](http://voidtools.com/)
