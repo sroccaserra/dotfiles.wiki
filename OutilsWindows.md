@@ -1,5 +1,7 @@
 ### Développement
 
+Voir aussi : [Scott Hanselman's 2011 Ultimate Developer and Power Users Tool List](http://www.hanselman.com/blog/ScottHanselmans2011UltimateDeveloperAndPowerUsersToolListForWindows.aspx).
+
 - [Ruby](http://rubyinstaller.org/)
 - [Vim](http://www.vim.org/download.php)
 - [GNU Emacs](http://www.gnu.org/software/emacs/manual/html_node/efaq-w32/index.html)
@@ -24,5 +26,3 @@
 - [CCleaner](https://www.piriform.com/ccleaner)
 - [Everything Search Engine](http://voidtools.com/)
 - [WindowPadX](http://hoppfrosch.github.io/WindowPadX/files/WindowPadX-ahk.html)
-
-Voir aussi [Scott Hanselman's 2011 Ultimate Developer and Power Users Tool List](http://www.hanselman.com/blog/ScottHanselmans2011UltimateDeveloperAndPowerUsersToolListForWindows.aspx)
