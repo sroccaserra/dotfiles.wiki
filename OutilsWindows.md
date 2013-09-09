@@ -1,9 +1,9 @@
 - [Total Commander](http://www.ghisler.com/)
 - [SlickRun](http://www.bayden.com/SlickRun/)
 - [Launchy](http://www.launchy.net/)
-- [putty-launchy-plugin](https://code.google.com/p/putty-launchy-plugin/) = A plugin to add completion of saved PuTTY sessions to Launchy
+- [putty-launchy-plugin](https://code.google.com/p/putty-launchy-plugin/) - A plugin to add completion of saved PuTTY sessions to Launchy
 - [Rapid Environment Editor](http://www.rapidee.com/en/about)
-- [Ditto](http://ditto-cp.sourceforge.net/) = Clipboard manager
-- [KatMouse](http://ehiti.de/katmouse/) = Mouse wheel enhancement for Windows
+- [Ditto](http://ditto-cp.sourceforge.net/) - Clipboard manager
+- [KatMouse](http://ehiti.de/katmouse/) - Mouse wheel enhancement for Windows
 - [CCleaner](https://www.piriform.com/ccleaner)
 - [Everything Search Engine](http://voidtools.com/)
