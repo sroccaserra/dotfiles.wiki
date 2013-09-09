@@ -7,5 +7,6 @@
 - [KatMouse](http://ehiti.de/katmouse/) - Mouse wheel enhancement for Windows
 - [SmartGitHg](http://www.syntevo.com/smartgithg/)
 - [WinSCP](http://winscp.net/eng/index.php)
+- [SQLyog](https://www.webyog.com/product/sqlyog)
 - [CCleaner](https://www.piriform.com/ccleaner)
 - [Everything Search Engine](http://voidtools.com/)
