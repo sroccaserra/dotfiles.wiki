@@ -5,5 +5,6 @@
 - [Rapid Environment Editor](http://www.rapidee.com/en/about)
 - [Ditto](http://ditto-cp.sourceforge.net/) - Clipboard manager
 - [KatMouse](http://ehiti.de/katmouse/) - Mouse wheel enhancement for Windows
+- [SmartGitHg](http://www.syntevo.com/smartgithg/)
 - [CCleaner](https://www.piriform.com/ccleaner)
 - [Everything Search Engine](http://voidtools.com/)
