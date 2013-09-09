@@ -20,3 +20,4 @@
 - [KatMouse](http://ehiti.de/katmouse/) - Mouse wheel enhancement for Windows
 - [CCleaner](https://www.piriform.com/ccleaner)
 - [Everything Search Engine](http://voidtools.com/)
+- [WindowPadX](http://hoppfrosch.github.io/WindowPadX/files/WindowPadX-ahk.html)
