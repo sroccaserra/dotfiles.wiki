@@ -1,10 +1,10 @@
 ### Développement
 
-- [SmartGitHg](http://www.syntevo.com/smartgithg/)
-- [IntelliJ IDEA](https://www.jetbrains.com/idea/)
+- [Ruby](http://rubyinstaller.org/)
 - [Vim](http://www.vim.org/download.php)
 - [GNU Emacs](http://www.gnu.org/software/emacs/manual/html_node/efaq-w32/index.html)
-- [Ruby](http://rubyinstaller.org/)
+- [SmartGitHg](http://www.syntevo.com/smartgithg/)
+- [IntelliJ IDEA](https://www.jetbrains.com/idea/)
 - [SQLyog](https://www.webyog.com/product/sqlyog)
 - [PuTTY](PuTTY)
 - [WinSCP](http://winscp.net/eng/index.php)
