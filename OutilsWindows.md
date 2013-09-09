@@ -1,5 +1,5 @@
-Développement
--------------
+### Développement
+
 - [SmartGitHg](http://www.syntevo.com/smartgithg/)
 - [IntelliJ IDEA](https://www.jetbrains.com/idea/)
 - [Vim](http://www.vim.org/download.php)
@@ -7,8 +7,8 @@ Développement
 - [SQLyog](https://www.webyog.com/product/sqlyog)
 - [WinSCP](http://winscp.net/eng/index.php)
 
-Améliorations pour Windows
---------------------------
+### Améliorations pour Windows
+
 - [Total Commander](http://www.ghisler.com/)
 - [SlickRun](http://www.bayden.com/SlickRun/)
 - [Launchy](http://www.launchy.net/)
