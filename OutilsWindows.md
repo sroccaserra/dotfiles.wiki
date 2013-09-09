@@ -1,6 +1,6 @@
-### Développement
-
 Voir aussi : [Scott Hanselman's 2011 Ultimate Developer and Power Users Tool List](http://www.hanselman.com/blog/ScottHanselmans2011UltimateDeveloperAndPowerUsersToolListForWindows.aspx).
+
+### Développement
 
 - [Ruby](http://rubyinstaller.org/)
 - [Vim](http://www.vim.org/download.php)
