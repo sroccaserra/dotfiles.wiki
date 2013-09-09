@@ -1,0 +1,2 @@
+- [Ditto](http://ditto-cp.sourceforge.net/) Clipboard manager
+- [KatMouse](http://ehiti.de/katmouse/) Mouse wheel enhancement for Windows
