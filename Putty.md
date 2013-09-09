@@ -1,3 +1,3 @@
 - L'original : http://www.chiark.greenend.org.uk/~sgtatham/putty/
 - Un fork : http://www.9bis.net/kitty/
-- ConfigurationDePuTTY
+- [Configuration de PuTTY](ConfigurationDePuTTY)
