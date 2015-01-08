@@ -6,12 +6,12 @@ Dépendances :
 
 ## Créer la conf de base
 
-L'idée est d'avoir un répertoire `debian/` (qu'on peut versionner avec le code) avec uniquement la conf debian pour la création du paquet, et un (ou plusieurs) autres répertoires, avec le(s) contenu(s) à livrer.
+L'idée est d'avoir un répertoire `debian/` (qu'on peut versionner avec le code) avec uniquement la conf debian pour la création du paquet.
 
 Générer le répertoire `debian/` :
 
 ```shell
-$ dh_make --createorig --native -p my-project_0.0.1
+$ dh_make --createorig --native --single -p my-project_0.0.1
 ```
 
 Attention, dans cette arbo minimale, éditer et remplir correctement les fichiers de conf.
@@ -20,18 +20,24 @@ Les champs du fichier `debian/control` sont expliqués [ici](http://www.debian.o
 
 Ensuite, écrire la règle `install:` définie dans `debian/rules`. Lors de la génération du paquet, cette règle utilisera `dh_install` pour inclure le ou les contenus à livrer, et définir où ils devront s'installer.
 
-Par exemple, la règle suivante incluera le contenu `../dist/contents` dans le paquet pour l'installer dans `/srv/my-project/contents` :
+Par exemple, la règle ci-dessous incluera le contenu `../dist/contents` dans le paquet pour l'installer dans `/srv/my-project/contents` :
+
+Indiquer également la dépendance entre les tâches =binary:= et =install:=.
 
 ```makefile
 install:
     dh_install ../dist/contents srv/my-project/
+
+binary: install
 ```
 
 ## Générer un paquet
 
-Créer un répertoire temporaire, et y copier tous les contenus nécessaires à la livraison, dont le répertoire `debian/` définit précédemment.
+Créer un répertoire temporaire, et y copier tous les contenus nécessaires à la livraison, dont :
+- le répertoire `debian/` définit précédemment,
+- et un (ou plusieurs) autres répertoires, avec le(s) contenu(s) à livrer, qui seront ciblés par la règle `install:` lors de la création du package.
 
-Ensuite, aller dans le répertoire temporaire contenant la copie de `debian/`.
+Ensuite, aller dans ce répertoire temporaire contenant la copie de `debian/`.
 
 Mettre à jour le numéro de version dans les confs debian avec la commande `dch` :
 
