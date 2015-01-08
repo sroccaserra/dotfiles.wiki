@@ -22,7 +22,7 @@ Ensuite, écrire la règle `install:` définie dans `debian/rules`. Lors de la g
 
 Par exemple, la règle ci-dessous incluera le contenu `../dist/contents` dans le paquet pour l'installer dans `/srv/my-project/contents` :
 
-Indiquer également la dépendance entre les tâches =binary:= et =install:=.
+Indiquer également la dépendance entre les tâches `binary:` et `install:`.
 
 ```makefile
 install:
