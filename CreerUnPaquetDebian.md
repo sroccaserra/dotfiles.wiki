@@ -55,6 +55,7 @@ Note : cette commande génère un paquet non signé "binary-only" (sans paquet "
 
 ## Références
 
+- `man dh_make`
 - `man deb-control`
 
 Sur le site Debian :
