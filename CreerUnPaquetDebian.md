@@ -14,13 +14,9 @@ Générer le répertoire `debian/` :
 $ dh_make --createorig --native --single -p my-project_0.0.1
 ```
 
-Attention, dans cette arbo minimale, éditer et remplir correctement les fichiers de conf.
+Attention, dans cette arbo minimale, éditer et remplir correctement les fichiers de conf. Les champs du fichier `debian/control` entre autres sont expliqués [ici](http://www.debian.org/doc/debian-policy/ch-controlfields.html).
 
-Les champs du fichier `debian/control` sont expliqués [ici](http://www.debian.org/doc/debian-policy/ch-controlfields.html).
-
-Ajouter un fichier `debian/conffiles`, et y lister tous les fichiers livrés qui correspondent à des fichiers de conf.
-
-Ensuite, écrire la règle `install:` définie dans `debian/rules`. Lors de la génération du paquet, cette règle utilisera `dh_install` pour inclure le ou les contenus à livrer, et définir où ils devront s'installer.
+Ensuite, éditer le fichier `debian/rules` et écrire la règle `install:`. Lors de la génération du paquet, cette règle utilisera `dh_install` pour inclure le ou les contenus à livrer, et définir où ils devront s'installer.
 
 Par exemple, la règle ci-dessous incluera le contenu `../dist/contents` dans le paquet pour l'installer dans `/srv/my-project/contents` :
 
@@ -32,6 +28,8 @@ install:
 
 binary: install
 ```
+
+Ajouter un fichier `debian/conffiles`, et y lister tous les fichiers installés par le package qui correspondent à des fichiers de conf.
 
 ## Générer un paquet
 
