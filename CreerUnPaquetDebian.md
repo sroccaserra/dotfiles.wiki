@@ -7,7 +7,7 @@ Générer le répertoire `debian/` :
 $ dh_make --createorig --native -p my-project_0.0.1
 ```
 
-Attention, dans cette arbo minimale, il éditer et remplir correctement les fichiers de conf.
+Attention, dans cette arbo minimale, éditer et remplir correctement les fichiers de conf.
 
 Les champs du fichier `debian/control` sont expliqués [ici](http://www.debian.org/doc/debian-policy/ch-controlfields.html).
 
