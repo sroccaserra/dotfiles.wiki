@@ -42,6 +42,8 @@ Note : cette commande génère un paquet non signé "binary-only" (sans paquet "
 
 ## Références
 
+- `man deb-control`
+
 Sur le site Debian :
 
 - http://www.debian.org/doc/manuals/debian-faq/ch-pkg_basics.en.html
