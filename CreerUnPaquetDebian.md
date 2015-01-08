@@ -1,3 +1,9 @@
+## Dépendances
+
+- `build-essential`
+- `dh-make`
+- `devscripts`
+
 ## Créer la conf de base
 
 L'idée est d'avoir un répertoire `debian/` (qu'on peut versionner avec le code) avec uniquement la conf debian pour la création du paquet, et un (ou plusieurs) autres répertoires, avec le(s) contenu(s) à livrer.
@@ -21,11 +27,6 @@ install:
 ```
 
 ## Générer un paquet
-
-Dépendances :
-- `build-essential`
-- `dh-make`
-- `devscripts`
 
 Créer un répertoire temporaire, et y copier tous les contenus nécessaires à la livraison, dont le répertoire `debian/` définit précédemment.
 
