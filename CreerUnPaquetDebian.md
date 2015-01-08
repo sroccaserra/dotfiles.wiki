@@ -59,10 +59,15 @@ Note : cette commande génère un paquet non signé "binary-only" (sans paquet "
 
 Sur le site Debian :
 
-- http://www.debian.org/doc/manuals/debian-faq/ch-pkg_basics.en.html
+- https://www.debian.org/doc/manuals/debian-faq/ch-pkg_basics.en.html
 - https://www.debian.org/doc/debian-policy/ch-controlfields.html
+- https://www.debian.org/doc/debian-policy/ap-pkg-conffiles.html
 
 Dans le Wiki Debian :
 
 - http://wiki.debian.org/CreateDummyPackage
 - http://wiki.debian.org/HowToPackageForDebian
+
+Autres :
+
+- https://www.debian-administration.org/article/336/Rolling_your_own_Debian_packages_part_1
