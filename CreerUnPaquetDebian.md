@@ -1,4 +1,4 @@
-## Dépendances
+Dépendances :
 
 - `build-essential`
 - `dh-make`
@@ -9,6 +9,7 @@
 L'idée est d'avoir un répertoire `debian/` (qu'on peut versionner avec le code) avec uniquement la conf debian pour la création du paquet, et un (ou plusieurs) autres répertoires, avec le(s) contenu(s) à livrer.
 
 Générer le répertoire `debian/` :
+
 ```shell
 $ dh_make --createorig --native -p my-project_0.0.1
 ```
