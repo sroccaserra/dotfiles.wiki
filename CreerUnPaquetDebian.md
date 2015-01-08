@@ -1,8 +1,13 @@
 ## Créer la conf de base
 
-L'idée est d'avoir un répertoire `debian/` avec uniquement la conf debian pour la création du paquet, et un (ou plusieurs) autres répertoires, avec le(s) contenu(s) à livrer.
+L'idée est d'avoir un répertoire `debian/` (qu'on peut versionner avec le code) avec uniquement la conf debian pour la création du paquet, et un (ou plusieurs) autres répertoires, avec le(s) contenu(s) à livrer.
 
-Attention, dans cette arbo minimale, il faut renommer certain fichiers avec le nom qu'aura le paquet, et remplir correctement les infos de conf.
+Générer le répertoire `debian/` :
+```shell
+$ dh_make --createorig --native -p my-project_0.0.1
+```
+
+Attention, dans cette arbo minimale, il éditer et remplir correctement les fichiers de conf.
 
 Les champs du fichier `debian/control` sont expliqués [ici](http://www.debian.org/doc/debian-policy/ch-controlfields.html).
 
