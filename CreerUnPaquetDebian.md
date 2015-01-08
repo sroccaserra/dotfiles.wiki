@@ -42,7 +42,7 @@ Ensuite, aller dans ce répertoire temporaire contenant la copie de `debian/`.
 Mettre à jour le numéro de version dans les confs debian avec la commande `dch` :
 
 ```shell
-$ dch -v "X.X.X-1" "Petite description"
+$ dch -v "X.X.X" "Petite description"
 ```
 
 Lancer la commande de génération du paquet (utilise les fichiers de conf de `debian/` définis plus haut, dont le fichier `debian/rules`) :
