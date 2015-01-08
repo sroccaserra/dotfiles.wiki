@@ -1,0 +1,53 @@
+## Créer la conf de base
+
+L'idée est d'avoir un répertoire `debian/` avec uniquement la conf debian pour la création du paquet, et un (ou plusieurs) autres répertoires, avec le(s) contenu(s) à livrer.
+
+Attention, dans cette arbo minimale, il faut renommer certain fichiers avec le nom qu'aura le paquet, et remplir correctement les infos de conf.
+
+Les champs du fichier `debian/control` sont expliqués [ici](http://www.debian.org/doc/debian-policy/ch-controlfields.html).
+
+Ensuite, écrire la règle `install:` définie dans `debian/rules`. Lors de la génération du paquet, cette règle utilisera `dh_install` pour inclure le ou les contenus à livrer, et définir où ils devront s'installer.
+
+Par exemple, la règle suivante incluera le contenu `../dist/contents` dans le paquet pour l'installer dans `/srv/my-project/contents` :
+
+```makefile
+install:
+    dh_install ../dist/contents srv/my-project/
+```
+
+## Générer un paquet
+
+Dépendances :
+- `build-essential`
+- `dh-make`
+- `devscripts`
+
+Créer un répertoire temporaire, et y copier tous les contenus nécessaires à la livraison, dont le répertoire `debian/` définit précédemment.
+
+Ensuite, aller dans le répertoire temporaire contenant la copie de `debian/`.
+
+Mettre à jour le numéro de version dans les confs debian avec la commande `dch` :
+
+```shell
+$ dch -v "X.X.X-1" "Petite description"
+```
+
+Lancer la commande de génération du paquet (utilise les fichiers de conf de `debian/` définis plus haut, dont le fichier `debian/rules`) :
+
+```shell
+$ dpkg-buildpackage -us -uc -b
+```
+
+Note : cette commande génère un paquet non signé "binary-only" (sans paquet "source"). `-us -uc` pour sauter les signatures gpg, et `-b` pour "binary-only".
+
+## Références
+
+Sur le site Debian :
+
+- http://www.debian.org/doc/manuals/debian-faq/ch-pkg_basics.en.html
+- https://www.debian.org/doc/debian-policy/ch-controlfields.html
+
+Dans le Wiki Debian :
+
+- http://wiki.debian.org/CreateDummyPackage
+- http://wiki.debian.org/HowToPackageForDebian
