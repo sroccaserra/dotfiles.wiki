@@ -18,6 +18,8 @@ Attention, dans cette arbo minimale, éditer et remplir correctement les fichier
 
 Les champs du fichier `debian/control` sont expliqués [ici](http://www.debian.org/doc/debian-policy/ch-controlfields.html).
 
+Ajouter un fichier `debian/conffiles`, et y lister tous les fichiers livrés qui correspondent à des fichiers de conf.
+
 Ensuite, écrire la règle `install:` définie dans `debian/rules`. Lors de la génération du paquet, cette règle utilisera `dh_install` pour inclure le ou les contenus à livrer, et définir où ils devront s'installer.
 
 Par exemple, la règle ci-dessous incluera le contenu `../dist/contents` dans le paquet pour l'installer dans `/srv/my-project/contents` :
