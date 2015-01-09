@@ -33,11 +33,15 @@ Ajouter un fichier `debian/conffiles`, et y lister tous les fichiers installés 
 
 ## Générer un paquet
 
-Créer un répertoire temporaire, et y copier tous les contenus nécessaires à la livraison, dont :
-- le répertoire `debian/` définit précédemment,
-- et un (ou plusieurs) autres répertoires, avec le(s) contenu(s) à livrer, qui seront ciblés par la règle `install:` lors de la création du package.
+Créer un répertoire temporaire vide (par exemple `build`) qui servira à préparer une livraison indépendante de l'état de votre espace de travail.
 
-Ensuite, aller dans ce répertoire temporaire contenant la copie de `debian/`.
+Générer le contenu à livrer à partir des sources dans ce répertoire temporaire. C'est une étape spécifique à votre projet, qui peut inclure une compilation ou un `npm install` from scratch par exemple.
+
+Le(s) contenu(s) à livrer générés par cette étape seront ensuite ciblés par la règle `install:` lors de la création du package, donc attention à respecter les chemins indiqués dans `debian/rules`. Ces chemins sont relatifs au répertoire temporaire.
+
+Copier le répertoire `debian/` définit précédemment dans ce répertoire temporaire.
+
+Les étapes suivantes s'exécutent depuis ce répertoire temporaire.
 
 Mettre à jour le numéro de version dans les confs debian avec la commande `dch` :
 
