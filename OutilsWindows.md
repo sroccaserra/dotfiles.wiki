@@ -1,4 +1,4 @@
-Voir aussi : [Scott Hanselman's 2014 Ultimate Developer and Power Users Tool List for Windows](http://hanselman.com/tools).
+Voir aussi : <http://hanselman.com/tools>.
 
 ### Développement
 
